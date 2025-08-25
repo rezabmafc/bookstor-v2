@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+     header{
+        background-color:  rgb(95, 98, 102);
+     }   
+        
+.e{
+    direction: rtl;
+    text-align: left;
+    padding: 10px;
+    margin: 10px;
+}
+#r{
+   
+    padding: 30px;
+    
+}
+input{
+    text-align: right;
+}
+#a{
+    text-decoration: none;   
+    color: black; 
+}
+.container{
+    
+    margin: 50px ;
+    text-align: center;
+   
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0);
+}
+
+body{
+    direction: ltr;
+    font-family: arial,sans,serif;
+    background-color: #f8f9fa;
+
+}
+.s{
+    text-align: center;
+
+    
+   
+}
+table.op{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+th,td{
+    padding: 20px;
+}
+footer{
+    background-color:  rgb(95, 98, 102);
+    height: 400px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+#v{
+    color: white;
+    background-color: red;
+}
+#q{
+    color: white;
+    background-color:green;
+    width: 500px;
+    height: 50px;
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+
+}
+table.table{
+    margin-left: auto;
+    margin-right: auto;
+}
+.table{
+    direction: rtl;
+
+    background-color: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+
+}
+.table th,.table td{
+    padding: 15px;
+    text-align: center;
+
+}
+.table th{
+    background-color: #343a40;
+    color: #ffffff;
+}
+.table td{
+    border-bottom: 1px solid #dee2e6;
+}
+
+h1{
+    color: #343a40;
+    margin-bottom: 20px;
+}
+h3{
+    color: #343a40;
+}
+
+</style>
+    
+    <title>سبد خرید</title>
+    
+</head>
+<body>
+    <header>
+   <div class="e">
+       <table>
+        <tr>
+        <th id="r"><a id="a" href="">خانه</a></th>
+        <th id="r"><a id="a" href="">ثبت نام /ورود</a></th>
+        <th id="r"><a id="a" href="">لیست کتاب ها</a></th>
+        <th id="r"><a id="a" href="">تماس با ما</a></th>
+        <th id="r"><a id="a" href="">درباره ما</a></th>
+        <th id="r"><a id="a" href="">فروشندگان</a></th>
+        
+        </tr>
+        </table>
+        </header>
+      <div class="container mt-4">
+    
+        <h1>سبد خرید</h1>
+        
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>عنوان کتاب</th>
+                    <th>نویسنده</th>
+                    <th>قیمت</th>
+                    <th>تعداد</th>
+                    <th>جمع</th>
+                    <th>عملیات</th>
+                </tr>
+            </thead>
+            <tbody id="cart-items">
+                <!-- نمونه کتاب برای نمایش -->
+                <tr>
+                    <td>فیروزه فردوس</td>
+                    <td>مریم بصیری</td>
+                    <td>100000 تومان</td>
+                    <td>
+                        <input type="number" value="1" min="1" class="form-control" onchange="updateTotal()">
+                    </td>
+                    <td class="item-total">10000 تومان</td>
+                    <td><button id="v">حذف</button></td>
+                </tr>
+                <tr>
+                    <td>تاریخ مذاهب اسلامی </td>
+                    <td>محمد ابوزهره</td>
+                    <td>124000 تومان</td>
+                    <td>
+                        <input type="number" value="1" min="1" class="form-control" onchange="updateTotal()">
+                    </td>
+                    <td class="item-total">15000 تومان</td>
+                    <td><button id="v">حذف</button></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>مبلغ کل: <span id="total-price">224000</span> تومان</h3>
+       <button id="q"> <a href="./index(0).html" >نهایی‌سازی خرید</a></button>
+    </div>
+
+  
+   <div class="s">
+   <footer height="200">
+    <table class="op">
+        <tr>
+        <th id="r"><a id="a" href="">تماس با خانه کتاب ثامن</a></th>
+        <th id="r"><a id="a" href="./index(0).html">خدمات مشتریان</a></th>
+        <th id="r"><a id="a" href="./index(3).html">با خانه کتاب ثامن</a></th>
+        </tr>
+        <tr>
+            <td>تهران -افسریه- بیست متری سوم-کوچه شهید بلقدر -پلاک 10</td>
+            <td>سوالات متداول </td>
+            <td>درباره ما</td>
+            </tr>
+            <tr>
+                <td>02133812345</td>
+                <td>قوانین و مقررات</td>
+                <td>نمایندگی</td>
+                </tr>
+                <tr>
+                    <td>02133812455</td>
+                    <td>راهنمای ثبت  سفارش</td>
+                    <td>فرصت های شغلی</td>
+                   
+                    </tr>
+        </table>
+    <p>کلیه حقوق برای کتاب فروشی ثامن محفوظ است </p>
+    </footer>
+    </div>
+
+
+    <script>
+        function updateTotal() {
+            let total = 0;
+            const rows = document.querySelectorAll('#cart-items tr');
+            rows.forEach(row => {
+                const price = parseInt(row.cells[2].innerText.replace(' تومان', ''));
+                const quantity = parseInt(row.querySelector('input[type=number]').value);
+                const itemTotal = price * quantity;
+                row.querySelector('.item-total').innerText = itemTotal + ' تومان';
+                total += itemTotal;
+            });
+            document.getElementById('total-price').innerText = total;
+        }
+
+        function removeItem(button) {
+            const row = button.closest('tr');
+            row.remove();
+            updateTotal();
+        }
+    </script>
+
+</body>
+</html>
+

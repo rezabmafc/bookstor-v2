@@ -1,0 +1,2786 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+     header{
+        background-color: rgb(95, 98, 102);
+        
+     }   
+        
+.e{
+    direction: rtl;
+    text-align: left;
+    padding: 10px;
+    margin: 10px;
+}
+#r{
+   
+    padding: 30px;
+    
+}
+input{
+    text-align: right;
+}
+#a{
+    text-decoration: none;   
+    color: black; 
+}
+.container{
+    
+    margin: 50px ;
+    text-align: center;
+   
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0);
+}
+.search{
+    margin-bottom: 20px;
+
+}
+#search-input{
+    padding:10px ;
+    width: 70%;
+    border: 2px solid#ddd;
+    border-radius: 4px;
+    font-size: 16px;
+     
+}
+#search-button{
+padding: 10px 20px;
+background-color: #4CAF50;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-size: 16px;
+}
+body{
+    direction: ltr;
+ 
+}
+
+
+.s{
+    text-align: center;
+
+    
+   
+}
+.image-o{
+    text-align: center;
+    margin-left: auto;
+margin-right: auto;
+          display: flex;
+          
+          
+          
+}
+.image-o img{
+    display: inline-block;
+    margin: 5px;
+    vertical-align: middle;
+    padding: 5px;
+    width: 100px;
+    height: 150px;
+}
+
+.book{
+    width: 150px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: linen;
+    text-align: center;
+    min-width: 100px;
+    flex: 0 0 20%;
+    max-width: 250px;
+  
+
+}  
+.book img{
+    max-width: 100%;
+    height: auto;
+    text-align: right;
+}     
+.book h3{
+    font-size: 1.2em;
+    margin-top: 10px;
+    text-align: right;
+}
+.book p{
+    margin: 5px 0;
+    display:flex;
+    text-align: right;
+}
+#book-list{
+    width: 100%;
+    display: flex;
+   
+   
+    justify-content: start;
+
+}
+
+table.op{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    
+}
+th,td{
+    padding: 20px;
+}
+footer{
+    background-color:  rgb(95, 98, 102);
+    height: 400px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+
+.ouy{
+    background-image: url(./Jowhareh_galleries_2_poster_17d399ee-d525-4171-a386-33ddb558814c.jpeg);
+    background-size: cover;
+    background-position:center ;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0
+    
+}
+.poiu{
+    text-align: right;
+    direction: rtl;
+  
+}
+h1 {
+    color: #02182e;
+    margin-bottom: 20px;
+}
+
+.navbar {
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    padding: 10px 15px;
+    font-size: 1.1rem;
+}
+
+/* استایل کارت کتاب‌ها */
+
+/* استایل فیلترها و مرتب‌سازی */
+.form-label {
+    font-weight: bold;
+    text-align: center;
+    direction: rtl;
+   
+}
+form{
+    display: flex;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+.form-select {
+    border-radius: 5px;
+    
+}
+a{
+    text-decoration: none;
+}
+#rewq{
+    width: 700px;
+    margin: 20px;
+    height: 40px;
+    margin-right: 100px;
+    border-radius: 15px;
+    color: white;
+    background-color: #4CAF50;
+    padding: 10px;
+    padding-left: 50px;
+}
+.wer{
+    background-color: red;
+    margin: 35px;
+    width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+select{
+    width: 200px;
+    padding: 10px;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    background-color: #a2b828;
+    color: #333;
+    font-size: 16px;
+    appearance: none;
+    outline: none;
+    cursor: pointer;
+    direction: rtl;
+}
+select:hover{
+    border-color: #2980b9;
+}
+select:focus{
+    border-color: #1abc9c;
+}
+
+</style>
+    
+    <title>کتاب‌فروشی آنلاین</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ouy">
+    <header>
+   <div class="e">
+       <table>
+        <tr>
+        <th id="r"><a id="a" href="">خانه</a></th>
+        <th id="r"><a id="a" href="./index(0).html">ثبت نام /ورود</a></th>
+        <th id="r"><a id="a" href="./index(3).html">لیست کتاب ها</a></th>
+        <th id="r"><a id="a" href="./index(9).html">تماس با ما</a></th>
+        <th id="r"><a id="a" href="./index(10).html">درباره ما</a></th>
+        <th id="r"><a id="a" href="">فروشندگان</a></th>
+        <th id="r"><a id="a" href="./index(5).html">سبد خرید</a></th>
+        </tr>
+        </table>
+        </header>
+       <body>
+  <div class="container">
+    <h1>کتاب فروشی آنلاین ثامن</h1>
+    <div class="search">
+        <input type="text" id="search-input" placeholder="کتاب مورد نظر خود را وارد کنید ">  
+   <button id="search-button">جستجو</button>
+   </div>
+   </div>
+</div>
+
+    <div class="container mt-4">
+        <h1>لیست کتاب‌ها</h1>
+
+        <div class="row mb-3">
+            <form action="">
+            <div class="col-md-4">
+                <label for="filter-genre" class="form-label">فیلتر بر اساس ژانر</label>
+                <select id="filter-genre" class="form-select">
+                    <option value="">همه</option>
+                    <option value="fiction">داستانی</option>
+                    <option value="non-fiction">غیرداستانی</option>
+                    <option value="fantasy">فانتزی</option>
+                    <option value="science">علمی</option>
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label for="filter-price" class="form-label">فیلتر بر اساس قیمت</label>
+                <select id="filter-price" class="form-select">
+                    <option value="">همه</option>
+                    <option value="low">کمتر از ۲۰ هزار تومان</option>
+                    <option value="medium">۲۰ تا ۵۰ هزار تومان</option>
+                    <option value="high">بیشتر از ۵۰ هزار تومان</option>
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label for="sort" class="form-label">مرتب‌سازی بر اساس</label>
+                <select id="sort" class="form-select">
+                    <option value="popularity">محبوبیت</option>
+                    <option value="newest">جدیدترین‌ها</option>
+                    <option value="price">قیمت</option>
+                </select>
+            </div>
+        </form>
+        </div>
+  
+        
+
+
+   <div class="wer">
+      
+    
+<section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+<section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section><section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+ <section id="book-list">
+    <div class="image-o">
+     
+     <div class="book">
+     <img src="./038e21ca2f8a41cc9a3abf84e1af35a8.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+     <p>قیمت: 15000 تومان</p>
+   <p>امتیاز: ⭐⭐⭐⭐</p>
+     
+    </div>
+    </div>
+
+     
+    <div class="book">
+        <img src="./1038699977288472.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+                            <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+                  
+     </div>
+    </div>
+        <div class="book">
+        
+     <img src="./images (4).jfif" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+    <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    
+    <div class="book">
+      
+     <img src="./2-1-600x600.jpg" alt="عکس کتاب" width="50" height="100"> 
+     <h3><a href="./index(0).html">منظومه شمسسی</a></h3>
+     <div class="poiu">
+     
+     <p>قیمت :100000تومان</p>
+     <p>نویسنده:مریم بصیری</p>
+                  <p>قیمت: 15000 تومان</p>
+                <p>امتیاز: ⭐⭐⭐⭐</p>
+               
+    </div>
+    </div>
+    </div>
+</section>
+
+<button id="rewq"><a href="" id="rewq">مشاهده همه</a></button>
+</div>
+ 
+ 
+
+   <div class="s">
+   <footer height="200">
+    <table class="op">
+        <tr>
+        <th id="r"><a id="a" href="">تماس با خانه کتاب ثامن</a></th>
+        <th id="r"><a id="a" href="./index(0).html">خدمات مشتریان</a></th>
+        <th id="r"><a id="a" href="./index(3).html">با خانه کتاب ثامن</a></th>
+        </tr>
+        <tr>
+            <td>تهران -افسریه- بیست متری سوم-کوچه شهید بلقدر -پلاک 10</td>
+            <td>سوالات متداول </td>
+            <td>درباره ما</td>
+            </tr>
+            <tr>
+                <td>02133812345</td>
+                <td>قوانین و مقررات</td>
+                <td>نمایندگی</td>
+                </tr>
+                <tr>
+                    <td>02133812455</td>
+                    <td>راهنمای ثبت  سفارش</td>
+                    <td>فرصت های شغلی</td>
+                   
+                    </tr>
+        </table>
+    <p>کلیه حقوق برای کتاب فروشی ثامن محفوظ است </p>
+    </footer>
+    </div>
+</body>
+</html>

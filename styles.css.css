@@ -1,0 +1,454 @@
+    header{
+        background-color: rgb(95, 98, 102);
+     }   
+        
+.e{
+    direction: rtl;
+    text-align: left;
+    padding: 10px;
+    margin: 10px;
+}
+#r{
+   
+    padding: 30px;
+    
+}
+input{
+    text-align: right;
+}
+#a{
+    text-decoration: none;   
+    color: black; 
+}
+.container{
+    
+    margin: 50px ;
+    text-align: center;
+   
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0);
+}
+.search{
+    margin-bottom: 20px;
+
+}
+#search-input{
+    padding: 0.8rem; ;
+    width: 70%;
+    border: 2px solid#ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+     
+}
+#search-button{
+padding: 10px 20px;
+background-color: #4CAF50;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-size: 16px;
+}
+body{
+    direction: ltr;
+ 
+}
+
+
+.s{
+    text-align: center;
+
+    
+   
+}
+.image-o{
+    text-align: center;
+    margin: 30px;
+    
+          
+          display: flex;
+        
+          
+}
+.image-o img{
+    display: inline-block;
+    margin: 5px;
+    vertical-align: middle;
+    padding: 5px;
+    width: 100px;
+    height: 150px;
+}
+
+.book{
+    width: 90%;
+    margin: 0.5rem;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    text-align: center;
+    min-width: 150px;
+    flex: 1 1 200px;
+    max-width: 250px;
+  background-color: white;
+
+}  
+.bo{
+   
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    background-color:gold;
+    text-align: center;
+    min-width: 150px;
+    flex: 1 1 200px;
+    max-width: 250px;
+  background-color: white;
+
+}  
+.book img{
+    max-width: 100%;
+    height: auto;
+    text-align: right;
+}     
+.book h3{
+    font-size: 1.2em;
+    margin-top: 10px;
+    text-align: right;
+}
+.book p{
+    margin: 5px 0;
+    display:flex;
+    text-align: right;
+}
+#book-list{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    overflow-x: auto;
+    justify-content:center;
+    gap: 1rem;
+
+}
+
+table.op{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+th,td{
+    padding: 20px;
+}
+footer{
+    background-color:  rgb(95, 98, 102);
+    height: auto;
+    padding: 2rem;
+    text-align: center;
+    color: white;
+}
+.ramin{
+    margin: 10px;
+    margin-bottom:300px;
+}
+.reza{
+    background-color:gray;
+    margin: 10px;
+    margin-bottom:300px;
+}
+.ali{
+    background-color:blue;
+    margin: 10px;
+     margin-bottom:300px;
+}
+.moh{
+    background-color:red;
+    margin: 10px;
+     margin-bottom:300px;
+}
+.wer{
+    color:gold;
+     text-align: right;
+     margin: 10px;
+     margin-top: 180px;
+}
+.ouy{
+    background-image: url(./Jowhareh_galleries_2_poster_17d399ee-d525-4171-a386-33ddb558814c.jpeg);
+    background-size: cover;
+    background-position:center ;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0
+    
+}
+.poiu{
+    text-align: left;
+    direction: rtl;
+  
+}
+.mohamad{
+  align-items: center;
+    justify-content: center;
+    place-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 110px;
+}
+.mohamad img {
+    width: 100;
+max-width: 700px;
+height: auto;
+margin: 00.5rem;
+}
+#der{
+    background-color: #4CAF50;
+    color: white;
+  
+    width: 250px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    margin-top:30px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+color: white;
+padding: 0.5rem 0;
+text-align: center;
+}
+nav ul {
+list-style: none;
+padding: 0;
+margin: 0;
+display: flex;
+justify-content: center;
+flex-wrap: wrap; /* Allow navigation items to wrap */
+flex-direction: row;
+
+}
+nav ul li {
+margin: 0.5rem;
+margin: 0.3rem 0;
+}
+nav ul li a {
+color: white;
+text-decoration: none;
+padding: 5px 10px;
+display: block;
+transition: background-color 0.3s ease;
+}
+nav ul li a:hover {
+background-color: #575757;
+border-radius: 4px;
+}
+.op{
+padding: 25px;
+}
+#r{
+    padding: 00.5rem;
+
+}
+
+footer {
+  height: auto;
+  padding: 2rem;
+}
+
+footer nav ul {
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  footer nav ul {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+}
+
+
+
+/* استایل برای اسلایدر */
+        .slider {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+        .slides {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+        .slide {
+            min-width: 100%;
+        }
+        .slider-nav {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .slider-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background: #ccc;
+            border-radius: 50%;
+            margin: 0 5px;
+            cursor: pointer;
+        }
+        .slider-dot.active {
+            background: #4CAF50;
+        }
+        
+        /* استایل برای دکمه بازگشت به بالا */
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #4CAF50;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            font-size: 24px;
+            z-index: 1000;
+            transition: background-color 0.3s ease;
+        }
+        .back-to-top:hover {
+            background-color: #3e8e41;
+        }
+        
+        /* استایل برای نوار پیشرفت */
+        .progress-container {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: 4px;
+            background: #f1f1f1;
+            z-index: 1001;
+        }
+        .progress-bar {
+            height: 4px;
+            background: #4CAF50;
+            width: 0%;
+        }
+        
+        /* استایل برای مودال */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1002;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.5);
+        }
+        .modal-content {
+            background-color: #fefefe;
+            margin: 10% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+            max-width: 500px;
+            border-radius: 8px;
+            position: relative;
+        }
+        .close {
+            color: #aaa;
+            float: left;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .close:hover {
+            color: black;
+        }
+        
+        /* استایل برای اسکرول نرم */
+        html {
+            scroll-behavior: smooth;
+        }
+    
+   
+     
+    
+
+
+
+
+         /* سایر استایل‌های موجود... */
+
+  /* Mobile styles - for screens smaller than 768px */
+  @media screen and (max-width: 768px) {
+    nav ul {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    nav ul li {
+      margin: 10px 0;
+    }
+
+    .book, .bo {
+      flex: 0 0 45%;
+      min-width: auto;
+    }
+
+    .mohamad img {
+      width: 100%;
+      height: auto;
+    }
+
+    #book-list {
+      flex-wrap: wrap;
+    }
+  }
+
+  /* Tablet styles - for screens between 768px and 1024px */
+  @media screen and (min-width: 769px) and (max-width: 1024px) {
+    body {
+      padding: 0 20px;
+    }
+
+    .book, .bo {
+      flex: 0 0 30%;
+    }
+  }
+
+  /* Desktop styles - for screens larger than 1024px */
+  @media screen and (min-width: 1025px) {
+    .book, .bo {
+      flex: 0 0 20%;
+    }
+  }
+
+  /* Basic Fluid Images */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Ensure containers are fluid */
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+    
+    
+    
+    
+    
+    
+    
+    
+
